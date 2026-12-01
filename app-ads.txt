@@ -1,4 +1,3 @@
-# app-ads.txt for keroquillstudios.github.io
-# The real line is shown by AdMob (Apps > Thunee > app-ads.txt) and looks like the commented example below.
-# Replace the example with it, remove the leading "# ", and push. Until then this file declares no sellers.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# app-ads.txt for keroquillstudios.github.io (Keroshen Moodley, trading as Keroquill Studios)
+# Authorised digital seller: Google AdMob, publisher account declared below.
+google.com, pub-9233472619021902, DIRECT, f08c47fec0942fa0
