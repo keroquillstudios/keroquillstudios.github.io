@@ -1,3 +1,3 @@
-# app-ads.txt for keroquillstudios.github.io (Keroshen Moodley, trading as Keroquill Studios)
+# app-ads.txt for keroquillstudios.github.io (Keroquill Studios)
 # Authorised digital seller: Google AdMob, publisher account declared below.
 google.com, pub-9233472619021902, DIRECT, f08c47fec0942fa0
